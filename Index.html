@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Syria Med</title>
+<style>
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f7fb;
+  text-align: center;
+  margin: 0;
+  color: #18334b;
+}
+header {
+  background: #176b65;
+  color: white;
+  padding: 28px 15px;
+}
+h1 { margin: 0; font-size: 32px; }
+main { padding: 25px 18px; }
+p { font-size: 18px; }
+button, select {
+  width: 100%;
+  max-width: 380px;
+  padding: 16px;
+  margin: 10px auto;
+  border-radius: 12px;
+  border: 1px solid #ddd;
+  font-size: 18px;
+  display: block;
+}
+button {
+  background: #176b65;
+  color: white;
+  border: none;
+}
+footer { margin-top: 40px; color: #777; }
+</style>
+</head>
+<body>
+
+<header>
+<h1>🇸🇾 Syria Med</h1>
+<p>الرعاية الصحية أقرب إليك</p>
+</header>
+
+<main>
+<h2>أهلاً بك في سوريا ميد</h2>
+<p>ابحث عن الطبيب أو الممرض الذي تحتاجه</p>
+
+<select id="city">
+<option value="">اختر المحافظة</option>
+<option>دمشق</option>
+<option>ريف دمشق</option>
+<option>حلب</option>
+<option>حمص</option>
+<option>حماة</option>
+<option>اللاذقية</option>
+<option>طرطوس</option>
+<option>إدلب</option>
+<option>درعا</option>
+<option>السويداء</option>
+<option>دير الزور</option>
+<option>الرقة</option>
+<option>الحسكة</option>
+<option>القنيطرة</option>
+</select>
+
+<button onclick="search('طبيب')">👨‍⚕️ ابحث عن طبيب</button>
+<button onclick="search('ممرض')">👩‍⚕️ ابحث عن ممرض</button>
+
+<div id="result"></div>
+</main>
+
+<footer>
+Syria Med © 2026
+</footer>
+
+<script>
+function search(type) {
+ const city = document.getElementById("city").value;
+ if (!city) {
+  alert("يرجى اختيار المحافظة أولاً");
+  return;
+ }
+ document.getElementById("result").innerHTML =
+  "أنت تبحث عن " + type + " في " + city +
+  "<p>قريباً ستظهر قائمة مقدمي الرعاية الصحية.</p>";
+}
+</script>
+
+</body>
+</html>
+
+Visa citerad text
